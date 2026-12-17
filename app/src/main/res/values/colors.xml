@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_teal">#FF0F766E</color>
+    <color name="brand_slate">#FF0F172A</color>
+    <color name="brand_background">#FFF7F8FA</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
